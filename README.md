@@ -62,6 +62,5 @@
 ## <picture><source media="(prefers-color-scheme: dark)" srcset="assets/title-domaines-dark.svg"><img src="assets/title-domaines.svg" alt="Domaines" width="720"></picture>
 
 - **Protection des données** - RGPD, Loi Informatique et Libertés, registre des traitements, analyse de contrats et de clauses
-- **Régulation de l'IA** - AI Act
-- **Sécurité** - hachage, chiffrement, bonnes pratiques de stockage des secrets
-- **IA juridique** - RAG, extraction et vérification automatisées de documents, veille juridique
+- **Cryptographie** - hachage, chiffrement, bonnes pratiques de stockage des secrets
+- **IA en local** - RAG, extraction et vérification automatisées de documents, veille 
